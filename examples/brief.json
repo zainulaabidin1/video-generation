@@ -1,0 +1,16 @@
+{
+  "campaign_id": "example-engineering-brand",
+  "topic": "How a water pump works and why cavitation matters",
+  "required_hashtags": ["#ad", "#Engineering"],
+  "required_mentions": ["@ExampleBrand"],
+  "disclosure_text": "Paid partnership with ExampleBrand",
+  "cta_overlay": "Explore the engineering behind the flow",
+  "accepted_platforms": ["youtube", "tiktok", "instagram"],
+  "eligible_geographies": [],
+  "min_duration": 65,
+  "max_duration": 72,
+  "banned_words": ["guaranteed earnings"],
+  "submission_window_minutes": null,
+  "terms_url": null,
+  "rights_confirmed": false
+}

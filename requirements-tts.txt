@@ -1,0 +1,3 @@
+# Optional: needed only for Google Cloud TTS or Whisper alignment.
+google-cloud-texttospeech>=2.25,<3
+faster-whisper>=1.1,<2
